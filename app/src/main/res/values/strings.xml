@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">atom_habit</string>
+    <string name="nav_habits">习惯</string>
+    <string name="nav_statistics">统计</string>
+    <string name="nav_pomodoro">番茄钟</string>
+    <string name="nav_settings">设置</string>
+</resources>
